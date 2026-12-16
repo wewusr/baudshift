@@ -9,3 +9,8 @@ build/
 dist/
 src/baudshift/example_vids/
 
+
+# Local benchmark output, workspace metadata, and optional media fixtures
+.baudshift/
+.hcm/
+assets/
